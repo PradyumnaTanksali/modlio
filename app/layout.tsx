@@ -3,7 +3,7 @@ import { sans, mono } from "./fonts";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://modlio.corsw.in"),
+  metadataBase: new URL("https://modlio.corsw.com"),
   title: "Modlio · Enterprise software that doesn't go down.",
   description:
     "Modlio builds long-running, high-stakes platforms in healthcare, fintech, and IoT — engineered for uptime, audits, and decade-scale thinking.",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     title: "Modlio · Enterprise software that doesn't go down.",
     description:
       "Long-running, high-stakes platforms — healthcare, fintech, IoT.",
-    url: "https://modlio.corsw.in",
+    url: "https://modlio.corsw.com",
     siteName: "Modlio",
     type: "website",
   },

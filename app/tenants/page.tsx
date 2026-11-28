@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title: "Tenants — Modlio",
     description:
       "The tenant register of Arogyam, Modlio's healthcare platform. 1 operating, 12 in onboarding pipeline.",
-    url: "https://modlio.corsw.in/tenants",
+    url: "https://modlio.corsw.com/tenants",
     siteName: "Modlio",
     type: "website",
   },

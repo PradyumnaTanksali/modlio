@@ -1,6 +1,6 @@
 # MODLIO — Site Brief
 
-> A landing site for **Modlio** — Corner Software's flagship enterprise product division. Currently at `modlio.vercel.app`, deploying to `modlio.corsw.in`. The current site is a generic agency template — *"Transform Your Digital Vision," contact form, services grid* — and gets rewritten end to end.
+> A landing site for **Modlio** — Corner Software's flagship enterprise product division. Currently at `modlio.vercel.app`, deploying to `modlio.corsw.com`. The current site is a generic agency template — *"Transform Your Digital Vision," contact form, services grid* — and gets rewritten end to end.
 
 ---
 
@@ -9,7 +9,7 @@
 This site sits in a **family of three**, each in its own repo:
 
 - **Modlio** (this site) — enterprise division. Engineered + technical + schematic.
-- **Corsw** — parent holding company. Built in a separate repo. Reference at `corsw.in`.
+- **Corsw** — parent holding company. Built in a separate repo. Reference at `corsw.com`.
 - **Scene** — sibling indie studio. Already deployed at `scene-studio-xi.vercel.app`. Reference only.
 
 You are not building Corsw or Scene in this repo. They are siblings only.
@@ -331,7 +331,7 @@ STACK           Next.js · Neon Postgres ·      stk
                 Drizzle · Better Auth
 ```
 
-**Outbound link (bottom-right):** `streamline.corsw.in →`
+**Outbound link (bottom-right):** `streamline.corsw.com →`
 
 A reserved slot returns above the fold only when a third platform enters research — the `IN RESEARCH` placeholder card (`RESERVED · RETURN IN <year>`, hairline dashes, no diagram) stays in `PlatformCard` for that case.
 
@@ -447,9 +447,9 @@ deck.
 ```
 LEFT COLUMN:
 
-PARENT          Corner Software (corsw.in)
+PARENT          Corner Software (corsw.com)
 DIVISION        I of II
-SIBLING         Scene (scene.corsw.in) — indie product studio
+SIBLING         Scene (scene.corsw.com) — indie product studio
 FOUNDED         2025
 LOCATIONS       Hyderabad · Pune · Solapur
 
@@ -472,7 +472,7 @@ and we are not raising. We grow by retained earnings.
 **Copy:**
 
 ```
-To see a platform running, write to:     hello@corsw.in
+To see a platform running, write to:     hello@corsw.com
 
 We respond within 48 hours on business days.
 We do not take unsolicited proposals.
@@ -616,8 +616,8 @@ Set in **Inter, weight 500, all-caps, no letter-spacing** — `MODLIO`. Tighter 
 - Always render schematic SVGs inline with `<title>` and `<desc>` for a11y.
 - Always show real numbers. If a metric is aspirational, label it `target`. If it's measured, label it `measured`.
 - Always use mono for status badges, ordinals, and labels.
-- Always link to the parent (`corsw.in`) in the footer.
-- Always link to the sibling (`scene.corsw.in`) in the Provenance section.
+- Always link to the parent (`corsw.com`) in the footer.
+- Always link to the sibling (`scene.corsw.com`) in the Provenance section.
 - Always test against the Corsw and Scene sites side-by-side. The three should look like a family.
 
 ---

@@ -1,5 +1,5 @@
 /** Where demo requests go. One address, named once. */
-export const DEMO_EMAIL = "hello@corsw.in";
+export const DEMO_EMAIL = "hello@corsw.com";
 
 export type PlatformStatus = "operating" | "in-build" | "in-research";
 
@@ -41,7 +41,7 @@ export const platforms: Platform[] = [
         meta: "stk",
       },
     ],
-    link: { label: "drtanvis.corsw.in", href: "https://drtanvis.corsw.in/en" },
+    link: { label: "drtanvis.corsw.com", href: "https://drtanvis.corsw.com/en" },
     internalLink: { label: "tenants", href: "/tenants" },
   },
   {
@@ -73,7 +73,7 @@ export const platforms: Platform[] = [
         meta: "stk",
       },
     ],
-    link: { label: "stream.corsw.in", href: "https://stream.corsw.in" },
+    link: { label: "stream.corsw.com", href: "https://stream.corsw.com" },
   },
   {
     ordinal: "03",
@@ -108,6 +108,6 @@ export const platforms: Platform[] = [
         meta: "stk",
       },
     ],
-    link: { label: "ordio.corsw.in", href: "https://ordio.corsw.in" },
+    link: { label: "ordio.corsw.com", href: "https://ordio.corsw.com" },
   },
 ];

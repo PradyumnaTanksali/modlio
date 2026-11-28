@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 };
 
 /**
- * The screen every unassigned subdomain of corsw.in lands on. Shorter than the
+ * The screen every unassigned subdomain of corsw.com lands on. Shorter than the
  * homepage and pointed at one question — what does Modlio run, and can I see
  * it? Platform copy and schematics are the same ones the homepage uses; nothing
  * here is written twice.
@@ -40,7 +40,7 @@ export default function ShowcasePage() {
               Ask for a demo <span aria-hidden>&rarr;</span>
             </a>
             <a
-              href="https://modlio.corsw.in"
+              href="https://modlio.corsw.com"
               className="inline-flex items-center gap-2 font-mono text-[12.5px] tnum text-ink-muted transition-colors hover:text-ink"
             >
               <span className="border-b border-ink-rule pb-0.5">
@@ -77,13 +77,13 @@ export default function ShowcasePage() {
 
       <footer className="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-3 px-6 md:px-12 py-8">
         <a
-          href="https://corsw.in"
+          href="https://corsw.com"
           className="font-mono text-[11.5px] uppercase tracking-[0.12em] text-ink-faint transition-colors hover:text-ink-muted"
         >
           Corner Software
         </a>
         <p className="font-mono text-[11.5px] uppercase tracking-[0.12em] text-ink-faint">
-          modlio.corsw.in
+          modlio.corsw.com
         </p>
       </footer>
     </main>
