@@ -30,10 +30,10 @@ export function Provenance() {
                   label: "PARENT",
                   value: (
                     <a
-                      href="https://corsw.in"
+                      href="https://corsw.com"
                       className="link-draw border-b border-ink-rule hover:text-accent transition-colors"
                     >
-                      Corner Software (corsw.in)
+                      Corner Software (corsw.com)
                     </a>
                   ),
                 },
@@ -43,10 +43,10 @@ export function Provenance() {
                   value: (
                     <span>
                       <a
-                        href="https://scenestudio.corsw.in"
+                        href="https://scenestudio.corsw.com"
                         className="link-draw border-b border-ink-rule hover:text-accent transition-colors"
                       >
-                        Scene (scenestudio.corsw.in)
+                        Scene (scenestudio.corsw.com)
                       </a>
                       <span className="text-ink-faint"> — indie product studio</span>
                     </span>

@@ -18,16 +18,16 @@ export function Colophon({ className }: { className?: string }) {
 
         <div className="md:col-span-3 font-mono text-[11px] uppercase tracking-[0.12em] text-ink-faint flex flex-col gap-2 md:items-end">
           <a
-            href="https://corsw.in"
+            href="https://corsw.com"
             className="hover:text-accent transition-colors"
           >
-            <span className="link-draw">CORSW.IN</span> &nbsp;&rarr;
+            <span className="link-draw">CORSW.COM</span> &nbsp;&rarr;
           </a>
           <a
-            href="https://scenestudio.corsw.in"
+            href="https://scenestudio.corsw.com"
             className="hover:text-accent transition-colors"
           >
-            <span className="link-draw">SCENESTUDIO.CORSW.IN</span> &nbsp;&rarr;
+            <span className="link-draw">SCENESTUDIO.CORSW.COM</span> &nbsp;&rarr;
           </a>
         </div>
       </div>

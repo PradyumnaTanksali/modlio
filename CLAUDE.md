@@ -10,7 +10,7 @@ A single-page, engineered, technical-feeling site for **Modlio** — Corner Soft
 
 Modlio is one of three sites in a **family**:
 - **Modlio** (this one) — enterprise + engineered + electric-blue.
-- **Corsw** — parent holding company. Built in a separate repo. Reference at `corsw.in`.
+- **Corsw** — parent holding company. Built in a separate repo. Reference at `corsw.com`.
 - **Scene** — sibling indie studio. Already deployed at `scene-studio-xi.vercel.app`.
 
 You are not building Corsw or Scene in this repo. They are siblings only.
@@ -67,8 +67,8 @@ You are not building Corsw or Scene in this repo. They are siblings only.
 - Always render schematic SVGs inline with `<title>` and `<desc>` for a11y.
 - Always show real numbers. If a metric is aspirational, label it `target`. If it's measured, label it `measured`.
 - Always use mono for status badges, ordinals, and labels.
-- Always link to the parent (`corsw.in`) in the footer.
-- Always link to the sibling (`scene.corsw.in`) in the Provenance section.
+- Always link to the parent (`corsw.com`) in the footer.
+- Always link to the sibling (`scene.corsw.com`) in the Provenance section.
 - Always wrap motion components with `useReducedMotion()` checks.
 - Always test against `https://scene-studio-xi.vercel.app/` to confirm Modlio is *visually distinct*. The two should look like a family but not twins.
 
