@@ -21,13 +21,13 @@ export function Colophon({ className }: { className?: string }) {
             href="https://corsw.com"
             className="hover:text-accent transition-colors"
           >
-            <span className="link-draw">CORSW.IN</span> &nbsp;&rarr;
+            <span className="link-draw">CORSW.COM</span> &nbsp;&rarr;
           </a>
           <a
             href="https://scenestudio.corsw.com"
             className="hover:text-accent transition-colors"
           >
-            <span className="link-draw">SCENESTUDIO.CORSW.IN</span> &nbsp;&rarr;
+            <span className="link-draw">SCENESTUDIO.CORSW.COM</span> &nbsp;&rarr;
           </a>
         </div>
       </div>
